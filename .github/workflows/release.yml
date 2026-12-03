@@ -1,0 +1,55 @@
+# Publishes a version of Hugo as a GitHub release, with release/hugo-X.Y.Z-win-x64.zip and, when there is one, the
+# installer release/hugo-X.Y.Z-setup.exe, each with its .sha256 (checked first). Start it with "Run workflow" in the Actions tab (enter the version, e.g. 0.1.1): it makes tag vX.Y.Z
+# (tagger Hugo) on main and uses release/hugo-X.Y.Z-notes.md as the release notes. Pushing an annotated tag vX.Y.Z
+# also works: then the tag's message is the notes.
+name: Release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to release, e.g. 0.1.1"
+        required: true
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          REF: ${{ github.ref_name }}
+          EVENT: ${{ github.event_name }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT" = workflow_dispatch ]; then v="${VERSION#v}"; tag="v$v"; else tag="$REF"; v="${tag#v}"; fi
+          case "$v" in ""|*[!0-9.]*) echo "Not a version: '$v'"; exit 1 ;; esac
+          git clone --quiet --depth 1 --branch "$REF" "https://github.com/$REPO" src
+          zip="src/release/hugo-$v-win-x64.zip"
+          setup="src/release/hugo-$v-setup.exe"
+          test -f "$zip"
+          test -f "$zip.sha256"
+          (cd src/release && sha256sum -c "hugo-$v-win-x64.zip.sha256")
+          assets=("$zip" "$zip.sha256")
+          if [ -f "$setup" ] || [ -f "$setup.sha256" ]; then
+            test -f "$setup"
+            test -f "$setup.sha256"
+            (cd src/release && sha256sum -c "hugo-$v-setup.exe.sha256")
+            assets=("$setup" "$setup.sha256" "${assets[@]}")
+          fi
+          if [ "$EVENT" = workflow_dispatch ]; then
+            notes="src/release/hugo-$v-notes.md"
+            test -f "$notes"
+            cp "$notes" notes.md
+            obj=$(gh api "repos/$REPO/git/tags" -f tag="$tag" -F message=@notes.md -f object="$(git -C src rev-parse HEAD)" \
+                  -f type=commit -f "tagger[name]=Hugo" -f "tagger[email]=info@riverstreams.com" --jq .sha)
+            gh api "repos/$REPO/git/refs" -f ref="refs/tags/$tag" -f sha="$obj" --silent
+          else
+            obj=$(gh api "repos/$REPO/git/ref/tags/$tag" --jq .object.sha)
+            gh api "repos/$REPO/git/tags/$obj" --jq .message > notes.md
+          fi
+          gh release create "$tag" "${assets[@]}" --repo "$REPO" --title "Hugo $v" --notes-file notes.md --verify-tag

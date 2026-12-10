@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="release/hugo-0.1.3-setup.exe"><b>⬇ Download Hugo 0.1.3</b></a> (installer)
-  · or the <a href="release/hugo-0.1.3-win-x64.zip">zip</a>, to run without installing
+  <a href="release/hugo-0.1.4-setup.exe"><b>⬇ Download Hugo 0.1.4</b></a> (installer)
+  · or the <a href="release/hugo-0.1.4-win-x64.zip">zip</a>, to run without installing
 </p>
 
 ## Say hello to Hugo
@@ -27,7 +27,7 @@ he never goes on the internet.
 
 **With the installer** (recommended)
 
-1. **Download** [hugo-0.1.3-setup.exe](release/hugo-0.1.3-setup.exe) and run it.
+1. **Download** [hugo-0.1.4-setup.exe](release/hugo-0.1.4-setup.exe) and run it.
 2. Choose whether Hugo should **start when Windows starts** (off unless you tick it), and finish. No administrator
    rights are needed: Hugo is installed for you only.
 
@@ -36,7 +36,7 @@ and keeps your choices and settings.
 
 **Or with the zip**, nothing to install:
 
-1. **Download** [hugo-0.1.3-win-x64.zip](release/hugo-0.1.3-win-x64.zip) and extract it (right-click › *Extract All*).
+1. **Download** [hugo-0.1.4-win-x64.zip](release/hugo-0.1.4-win-x64.zip) and extract it (right-click › *Extract All*).
 2. **Double-click `hugo.exe`.**
 
 Hugo lands on your desktop, and his icon appears in the tray at the bottom right of the screen (it may be tucked under
@@ -61,8 +61,10 @@ With friends around they parade, huddle and do the stadium wave. With three or m
 pyramid, a balancing tower, leapfrog, cartwheels and a human cannonball. Big and small, calm and hyper all join in:
 a parade keeps to its slowest member's pace.
 
-**New in 0.1.3:** every character has its own size and its own energy. Right-click one and set them for that one
-only; Hugo remembers everyone next time.
+**New in 0.1.4:** Hugo talks, in little speech bubbles. He knows the time of day (morning coffee, lunch, Friday
+afternoon, home time, the holidays), notices a pending Windows restart, a nearly full disk, a USB stick and a busy
+processor, and goes quiet by himself while you are in a call. An optional stretch reminder nudges you to take a break.
+Plus 44 new comedy scenes and smoother walking.
 
 ## Meet the cast
 
@@ -120,8 +122,8 @@ Share your character with friends as a single `.zip`.
   delete Hugo's folder (and `%APPDATA%\Hugo`, if it exists).
 - **Registry:** the zip writes nothing to it. The installer adds an uninstall entry for your account and, only if you
   tick it, an entry that starts Hugo when you sign in; uninstalling removes both.
-- **Checksums:** SHA-256 in [hugo-0.1.3-setup.exe.sha256](release/hugo-0.1.3-setup.exe.sha256) and
-  [hugo-0.1.3-win-x64.zip.sha256](release/hugo-0.1.3-win-x64.zip.sha256).
+- **Checksums:** SHA-256 in [hugo-0.1.4-setup.exe.sha256](release/hugo-0.1.4-setup.exe.sha256) and
+  [hugo-0.1.4-win-x64.zip.sha256](release/hugo-0.1.4-win-x64.zip.sha256).
 
 The user guide that comes with Hugo (`README.txt`) has all the details.
 

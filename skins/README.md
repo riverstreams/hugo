@@ -9,7 +9,7 @@ These come with Hugo: tray icon › **Characters › Sample characters**.
 | | Skin | What they get up to | |
 |:-:|---|---|---|
 | <img src="previews/Croaky_the_Jester.gif" width="76" alt="Croaky the Jester"> | **Croaky the Jester** | A frog in motley who juggles, eats flies, does cartwheels and never learns about banana peels. | [Download](Croaky_the_Jester.zip) |
-| <img src="previews/Guru_Noodle.gif" width="76" alt="Guru Noodle"> | **Guru Noodle** | A bendy yoga teacher who meditates, levitates, teleports, balances on one finger and ties himself in knots. | [Download](Guru_Noodle.zip) |
+| <img src="previews/Guru_Noodle.gif" width="52" alt="Guru Noodle"> | **Guru Noodle** | A bendy yoga teacher who meditates, levitates, teleports, balances on one finger and ties himself in knots. | [Download](Guru_Noodle.zip) |
 | <img src="previews/Hoppy_the_Easter_Bunny.gif" width="66" alt="Hoppy the Easter Bunny"> | **Hoppy the Easter Bunny** | A springy rabbit who paints eggs (one hatches and runs off), hides an egg and forgets where, and munches carrots far too fast. | [Download](Hoppy_the_Easter_Bunny.zip) |
 | <img src="previews/Jingle_the_Elf.gif" width="92" alt="Jingle the Elf"> | **Jingle the Elf** | Santa's smallest, busiest helper: he hammers toys (and his thumb), wraps a present (and himself), winds up a tin robot that chases him and eats far too many candy canes. | [Download](Jingle_the_Elf.zip) |
 | <img src="previews/Kai_the_Surfer.gif" width="76" alt="Kai the Surfer"> | **Kai the Surfer** | A laid-back beach dude who waxes his board, surfs off on a little wave (and wipes out), loses his coconut to a seagull and naps in the sun until he is lobster red. | [Download](Kai_the_Surfer.zip) |

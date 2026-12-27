@@ -1,11 +1,10 @@
 # Skins
 
-A skin gives a character on your desktop a new look. Hugo comes with ten sample characters built in. Here are all ten
-redrawn in a new, more detailed look, and new characters to add to your cast.
+A skin gives a character on your desktop a new look. Here are the ten sample characters that come with Hugo, and new characters to add to your cast.
 
-## All ten in a new look
+## The ten sample characters
 
-Same tricks and sounds, new look.
+These come with Hugo: tray icon › **Characters › Sample characters**.
 
 | | Skin | What they get up to | |
 |:-:|---|---|---|
@@ -40,8 +39,8 @@ With their own tricks, props and sounds.
 
 1. **Download** a skin's `.zip`. There is no need to unzip it.
 2. Right-click Hugo's tray icon and choose **Characters › Import character…**, then pick the `.zip`.
-3. For a favourite in a new look, Hugo asks whether to replace the built-in character with the same name: choose
-   **Yes**. A new character is simply added.
+3. If you already have a character of that name, Hugo asks whether to replace it: choose **Yes** to update it. A new
+   character is simply added.
 
 Hugo switches to the new skin straight away. Then:
 

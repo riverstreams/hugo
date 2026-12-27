@@ -1,0 +1,6 @@
+# GitHub adds "Source code (zip)" and "Source code (tar.gz)" to every release and gives no way to leave them out.
+# This keeps the product files out of those archives: they hold only the README, the licence and the notices.
+* export-ignore
+README.md -export-ignore
+LICENSE -export-ignore
+THIRD_PARTY_NOTICES.txt -export-ignore

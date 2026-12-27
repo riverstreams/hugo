@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="release/hugo-0.2.0-setup.exe"><b>⬇ Download Hugo 0.2.0</b></a> (installer)
-  · or the <a href="release/hugo-0.2.0-win-x64.zip">zip</a>, to run without installing
+  <a href="release/hugo-0.2.1-setup.exe"><b>⬇ Download Hugo 0.2.1</b></a> (installer)
+  · or the <a href="release/hugo-0.2.1-win-x64.zip">zip</a>, to run without installing
 </p>
 
 ## Say hello to Hugo
@@ -27,16 +27,16 @@ he never goes on the internet.
 
 **With the installer** (recommended)
 
-1. **Download** [hugo-0.2.0-setup.exe](release/hugo-0.2.0-setup.exe) and run it.
+1. **Download** [hugo-0.2.1-setup.exe](release/hugo-0.2.1-setup.exe) and run it.
 2. Choose whether Hugo should **start when Windows starts** (off unless you tick it), and finish. No administrator
    rights are needed: Hugo is installed for you only.
 
-The installer also brings the skins below, ready in **Characters › Sample characters**. Running it again updates Hugo
-and keeps your choices and settings.
+The installer also brings the new characters below, ready in **Characters › Sample characters**. Running it again
+updates Hugo and keeps your choices and settings.
 
 **Or with the zip**, nothing to install:
 
-1. **Download** [hugo-0.2.0-win-x64.zip](release/hugo-0.2.0-win-x64.zip) and extract it (right-click › *Extract All*).
+1. **Download** [hugo-0.2.1-win-x64.zip](release/hugo-0.2.1-win-x64.zip) and extract it (right-click › *Extract All*).
 2. **Double-click `hugo.exe`.**
 
 Hugo lands on your desktop, and his icon appears in the tray at the bottom right of the screen (it may be tucked under
@@ -65,7 +65,9 @@ With friends around they parade, huddle and do the stadium wave. With three or m
 pyramid, a balancing tower, leapfrog, cartwheels and a human cannonball. Big and small, calm and hyper all join in:
 a parade keeps to its slowest member's pace.
 
-**New in 0.2.0:** Hugo climbs the side of the screen and hangs from the top, peeks in from the edge, chases the mouse
+**New in 0.2.1:** soft, smooth edges at every size, and every character now bows and high-fives in its own way.
+
+**Since 0.2.0,** Hugo climbs the side of the screen and hangs from the top, peeks in from the edge, chases the mouse
 pointer and dances to your music. Characters who meet stop to greet each other, high-five or chat. He stumbles, flies off
 or falls when you drag, shake, minimise or close his window, and keeps off the window you are working in. Right-click him
 for a menu of things to do. The tray menu now sets how busy everyone is and which apps' windows they may use, and has a
@@ -77,7 +79,7 @@ while you are in a call, and can remind you to stretch.
 ## Meet the cast
 
 <p align="center">
-  <img src="images/sample-characters.gif" width="436" alt="Ten sample characters walking: a frog jester, a sunflower, a knight on a hobby horse, a strict teacher, a yoga guru, Santa Claus, an elf, an Easter bunny, a witch and a surfer">
+  <img src="images/new-look-characters.gif" width="566" alt="Ten sample characters walking: a frog jester, a sunflower, a knight on a hobby horse, a strict teacher, a yoga guru, Santa Claus, an elf, an Easter bunny, a witch and a surfer">
 </p>
 
 Ten more characters come with Hugo, ready to play: **Croaky the Jester, Sunny the Sunflower, Sir Wobbleton,
@@ -88,17 +90,8 @@ Ms. Deadline, Guru Noodle, Santa Claus, Jingle the Elf, Hoppy the Easter Bunny, 
 - Mix them: **Characters › Mix** gives everyone on screen a different character.
 - Change just one: right-click it and use the arrows next to *This character*.
 
-### All ten in a new look
-
-<p align="center">
-  <img src="images/new-look-characters.gif" width="566" alt="The ten sample characters in their new, more detailed art">
-</p>
-
-All ten also come as **skins** in new, more detailed art: same tricks and sounds, new look. The installer puts them in
-place for you; with the zip, get them from the **[skins](skins/)** folder, which also shows how to put a skin on.
-
-These skins are part of Hugo and come under its [LICENSE](LICENSE); you may also share each zip on its own, free of
-charge and unmodified.
+All ten are in the **[skins](skins/)** folder too, one `.zip` each. They are part of Hugo and come under its
+[LICENSE](LICENSE); you may also share each zip on its own, free of charge and unmodified.
 
 ### New characters
 
@@ -118,8 +111,11 @@ Share your character with friends as a single `.zip`.
 
 ## Good to know
 
-- **Private:** Hugo never uses the internet and sends nothing anywhere. He hides while a full-screen game, video or
-  slideshow is running, and stays out of screen sharing and screenshots (you can change that in the tray menu).
+- **Private:** Hugo never uses the internet and sends nothing anywhere. To dance, he checks how loud your PC's sound
+  is; he never records it. To stay off apps you choose and quiet in calls, he checks which programs have windows open
+  and whether the microphone or camera is in use. None of this leaves your PC.
+- **Out of the way:** he hides while a full-screen game, video or slideshow is running, and stays out of screen
+  sharing and screenshots (you can change that in the tray menu).
 - **Taking a break:** the tray menu pauses Hugo, hides him for 15 minutes, an hour or until tomorrow morning, or
   dismisses everyone until you call them back.
 - **Requirements:** Windows 10 or 11, 64-bit. ARM PCs run him through Windows' built-in x64 emulation.
@@ -131,8 +127,8 @@ Share your character with friends as a single `.zip`.
   delete Hugo's folder (and `%APPDATA%\Hugo`, if it exists).
 - **Registry:** the zip writes nothing to it. The installer adds an uninstall entry for your account and, only if you
   tick it, an entry that starts Hugo when you sign in; uninstalling removes both.
-- **Checksums:** SHA-256 in [hugo-0.2.0-setup.exe.sha256](release/hugo-0.2.0-setup.exe.sha256) and
-  [hugo-0.2.0-win-x64.zip.sha256](release/hugo-0.2.0-win-x64.zip.sha256).
+- **Checksums:** SHA-256 in [hugo-0.2.1-setup.exe.sha256](release/hugo-0.2.1-setup.exe.sha256) and
+  [hugo-0.2.1-win-x64.zip.sha256](release/hugo-0.2.1-win-x64.zip.sha256).
 
 The user guide that comes with Hugo (`README.txt`) has all the details.
 

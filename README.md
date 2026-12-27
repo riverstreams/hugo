@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="release/hugo-0.1.4-setup.exe"><b>⬇ Download Hugo 0.1.4</b></a> (installer)
-  · or the <a href="release/hugo-0.1.4-win-x64.zip">zip</a>, to run without installing
+  <a href="release/hugo-0.2.0-setup.exe"><b>⬇ Download Hugo 0.2.0</b></a> (installer)
+  · or the <a href="release/hugo-0.2.0-win-x64.zip">zip</a>, to run without installing
 </p>
 
 ## Say hello to Hugo
@@ -27,7 +27,7 @@ he never goes on the internet.
 
 **With the installer** (recommended)
 
-1. **Download** [hugo-0.1.4-setup.exe](release/hugo-0.1.4-setup.exe) and run it.
+1. **Download** [hugo-0.2.0-setup.exe](release/hugo-0.2.0-setup.exe) and run it.
 2. Choose whether Hugo should **start when Windows starts** (off unless you tick it), and finish. No administrator
    rights are needed: Hugo is installed for you only.
 
@@ -36,7 +36,7 @@ and keeps your choices and settings.
 
 **Or with the zip**, nothing to install:
 
-1. **Download** [hugo-0.1.4-win-x64.zip](release/hugo-0.1.4-win-x64.zip) and extract it (right-click › *Extract All*).
+1. **Download** [hugo-0.2.0-win-x64.zip](release/hugo-0.2.0-win-x64.zip) and extract it (right-click › *Extract All*).
 2. **Double-click `hugo.exe`.**
 
 Hugo lands on your desktop, and his icon appears in the tray at the bottom right of the screen (it may be tucked under
@@ -55,16 +55,24 @@ the **^** arrow).
 | Triple-click him | He starts his next job straight away |
 | **Ctrl+Shift+click** him | A friend joins him, a little smaller and faster (up to 8 on screen) |
 | **Ctrl+Shift+right-click** one | That one leaves (the last one always stays) |
-| Right-click him | His own settings: size, energy (calm to hyper) and which character he is; sound for everyone |
+| Right-click him | His menu: sit, sleep, come here, climb the wall, do something, send away, and his settings (size, energy, which character he is) |
+| Rest the mouse on him | He likes being petted: a little heart pops up |
+| Poke him three times in a row | He grumbles and stomps off |
+| Drag his window fast and stop short | He flies off and lands somewhere else |
+| Play some music | After a few seconds he starts to dance |
 
 With friends around they parade, huddle and do the stadium wave. With three or more they put on a circus: a human
 pyramid, a balancing tower, leapfrog, cartwheels and a human cannonball. Big and small, calm and hyper all join in:
 a parade keeps to its slowest member's pace.
 
-**New in 0.1.4:** Hugo talks, in little speech bubbles. He knows the time of day (morning coffee, lunch, Friday
-afternoon, home time, the holidays), notices a pending Windows restart, a nearly full disk, a USB stick and a busy
-processor, and goes quiet by himself while you are in a call. An optional stretch reminder nudges you to take a break.
-Plus 44 new comedy scenes and smoother walking.
+**New in 0.2.0:** Hugo climbs the side of the screen and hangs from the top, peeks in from the edge, chases the mouse
+pointer and dances to your music. Characters who meet stop to greet each other, high-five or chat. He stumbles, flies off
+or falls when you drag, shake, minimise or close his window, and keeps off the window you are working in. Right-click him
+for a menu of things to do. The tray menu now sets how busy everyone is and which apps' windows they may use, and has a
+timer.
+
+He also talks in little speech bubbles, knows the time of day, notices what happens on your PC, goes quiet by himself
+while you are in a call, and can remind you to stretch.
 
 ## Meet the cast
 
@@ -112,7 +120,8 @@ Share your character with friends as a single `.zip`.
 
 - **Private:** Hugo never uses the internet and sends nothing anywhere. He hides while a full-screen game, video or
   slideshow is running, and stays out of screen sharing and screenshots (you can change that in the tray menu).
-- **Taking a break:** the tray menu pauses Hugo, or hides him for 15 minutes, an hour or until tomorrow morning.
+- **Taking a break:** the tray menu pauses Hugo, hides him for 15 minutes, an hour or until tomorrow morning, or
+  dismisses everyone until you call them back.
 - **Requirements:** Windows 10 or 11, 64-bit. ARM PCs run him through Windows' built-in x64 emulation.
 - **Smart App Control:** on Windows 11 PCs where it is switched on, it blocks apps that aren't signed yet, Hugo
   included for now.
@@ -122,8 +131,8 @@ Share your character with friends as a single `.zip`.
   delete Hugo's folder (and `%APPDATA%\Hugo`, if it exists).
 - **Registry:** the zip writes nothing to it. The installer adds an uninstall entry for your account and, only if you
   tick it, an entry that starts Hugo when you sign in; uninstalling removes both.
-- **Checksums:** SHA-256 in [hugo-0.1.4-setup.exe.sha256](release/hugo-0.1.4-setup.exe.sha256) and
-  [hugo-0.1.4-win-x64.zip.sha256](release/hugo-0.1.4-win-x64.zip.sha256).
+- **Checksums:** SHA-256 in [hugo-0.2.0-setup.exe.sha256](release/hugo-0.2.0-setup.exe.sha256) and
+  [hugo-0.2.0-win-x64.zip.sha256](release/hugo-0.2.0-win-x64.zip.sha256).
 
 The user guide that comes with Hugo (`README.txt`) has all the details.
 

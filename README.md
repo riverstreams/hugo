@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="release/hugo-0.3.1-setup.exe"><b>⬇ Download Hugo 0.3.1</b></a> (installer)
-  · or the <a href="release/hugo-0.3.1-win-x64.zip">zip</a>, to run without installing
+  <a href="release/hugo-0.3.2-setup.exe"><b>⬇ Download Hugo 0.3.2</b></a> (installer)
+  · or the <a href="release/hugo-0.3.2-win-x64.zip">zip</a>, to run without installing
 </p>
 
 ## Say hello to Hugo
@@ -27,7 +27,7 @@ he never goes on the internet.
 
 **With the installer** (recommended)
 
-1. **Download** [hugo-0.3.1-setup.exe](release/hugo-0.3.1-setup.exe) and run it.
+1. **Download** [hugo-0.3.2-setup.exe](release/hugo-0.3.2-setup.exe) and run it.
 2. Choose whether Hugo should **start when Windows starts** (off unless you tick it), and finish. No administrator
    rights are needed: Hugo is installed for you only.
 
@@ -36,7 +36,7 @@ updates Hugo and keeps your choices and settings.
 
 **Or with the zip**, nothing to install:
 
-1. **Download** [hugo-0.3.1-win-x64.zip](release/hugo-0.3.1-win-x64.zip) and extract it (right-click › *Extract All*).
+1. **Download** [hugo-0.3.2-win-x64.zip](release/hugo-0.3.2-win-x64.zip) and extract it (right-click › *Extract All*).
 2. **Double-click `hugo.exe`.**
 
 Hugo lands on your desktop, and his icon appears in the tray at the bottom right of the screen (it may be tucked under
@@ -65,7 +65,7 @@ With friends around they parade, huddle and do the stadium wave. With three or m
 pyramid, a balancing tower, leapfrog, cartwheels and a human cannonball. Big and small, calm and hyper all join in:
 a parade keeps to its slowest member's pace.
 
-**New in 0.3.1:** fixes for the mouse pointer, the right-click menu, the settings panel, importing, your own songs and more. **New in 0.3.0:** ten more comedy scenes for Hugo, from a hamster wheel that powers the printer to a bridge of folders between
+**New in 0.3.2:** the right-click menu opens every time, and settings are kept when another program is reading them. **New in 0.3.1:** fixes for the mouse pointer, the right-click menu, the settings panel, importing, your own songs and more. **New in 0.3.0:** ten more comedy scenes for Hugo, from a hamster wheel that powers the printer to a bridge of folders between
 two windows; every character peeks, pounces, grumbles, dances, floats and parachutes in its own look; big ones appear at once.
 
 **Since 0.2.0,** Hugo climbs the side of the screen and hangs from the top, peeks in from the edge, chases the mouse
@@ -97,12 +97,11 @@ All ten are in the **[skins](skins/)** folder too, one `.zip` each. They are par
 ### New characters
 
 <p align="center">
-  <img src="images/new-characters.gif" width="706" alt="Bjorn the Bug Slayer, IT Technician UDS, Buzzy the Fly, Bella the Butterfly, Sir Hobbyhorse Knight and the IT Technician">
+  <img src="images/new-characters.gif" width="586" alt="Bjorn the Bug Slayer, Buzzy the Fly, Bella the Butterfly, Sir Hobbyhorse Knight and the IT Technician">
 </p>
 
-**Bjorn the Bug Slayer**, **IT Technician UDS**, **Buzzy the Fly**, **Bella the Butterfly**, **Sir Hobbyhorse Knight**
-and the **IT Technician** join the cast with their own tricks, props and sounds. All but IT Technician UDS come with the
-installer; all six are in the **[skins](skins/README.md#new-characters)** folder too, under the same terms.
+**Bjorn the Bug Slayer**, **Buzzy the Fly**, **Bella the Butterfly**, **Sir Hobbyhorse Knight** and the **IT Technician**
+join the cast with their own tricks, props and sounds. They come with the installer, and all five are in the **[skins](skins/README.md#new-characters)** folder too, under the same terms.
 
 ## Make your own character
 
@@ -128,8 +127,8 @@ Share your character with friends as a single `.zip`.
   delete Hugo's folder (and `%APPDATA%\Hugo`, if it exists).
 - **Registry:** the zip writes nothing to it. The installer adds an uninstall entry for your account and, only if you
   tick it, an entry that starts Hugo when you sign in; uninstalling removes both.
-- **Checksums:** SHA-256 in [hugo-0.3.1-setup.exe.sha256](release/hugo-0.3.1-setup.exe.sha256) and
-  [hugo-0.3.1-win-x64.zip.sha256](release/hugo-0.3.1-win-x64.zip.sha256).
+- **Checksums:** SHA-256 in [hugo-0.3.2-setup.exe.sha256](release/hugo-0.3.2-setup.exe.sha256) and
+  [hugo-0.3.2-win-x64.zip.sha256](release/hugo-0.3.2-win-x64.zip.sha256).
 
 The user guide that comes with Hugo (`README.txt`) has all the details.
 
